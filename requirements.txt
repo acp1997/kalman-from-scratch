@@ -1,0 +1,4 @@
+numpy>=1.26
+scipy>=1.8
+statsmodels==0.14.6
+matplotlib        # optional — only for the Stage 0 SSE plot; the demo skips it if absent
